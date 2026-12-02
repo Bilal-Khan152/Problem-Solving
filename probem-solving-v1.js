@@ -53,27 +53,57 @@
 // const arr = [0, 1, 0, 3, 12];
 // console.log(moveZerosToEnd(arr));
 
-// check if two strings are anagrams or not
+// // check if two strings are anagrams or not
 
-function anagramChecker(string1, string2) {
-  if (string1.length !== string2.length) {
-    console.log("Given strings are not anagrams");
-    return false;
-  }
+// function anagramChecker(string1, string2) {
+//   if (string1.length !== string2.length) {
+//     console.log("Given strings are not anagrams");
+//     return false;
+//   }
 
-  const sortedString1 = string1.split("").sort().join("");
-  const sortedString2 = string2.split("").sort().join("");
+//   const sortedString1 = string1.split("").sort().join("");
+//   const sortedString2 = string2.split("").sort().join("");
 
-  for (let i = 0; i < sortedString1.length; i++) {
-    if (sortedString1[i] != sortedString2[i]) {
-      console.log("Given strings are not anagrams");
-      return false;
+//   for (let i = 0; i < sortedString1.length; i++) {
+//     if (sortedString1[i] != sortedString2[i]) {
+//       console.log("Given strings are not anagrams");
+//       return false;
+//     }
+//   }
+
+//   return true;
+// }
+
+// const string1 = "listen";
+// const string2 = "silent";
+// console.log(anagramChecker(string1, string2));
+
+
+// Enhance all arrays by adding a last() method to Array.prototype. This method should return the last element of the array. If the array is empty, return -1.
+
+// Array.prototype.last = function() {
+//     if (this.length > 0) {
+//         return this[this.length - 1];
+//     } else {
+//         return -1;
+//     }
+// };
+
+
+
+// Given an integer n, return a counter function that initially returns n and then returns one more than the previous value every subsequent time it is called.
+
+  function createCounter(n){
+    let result = n ;
+   
+    return function (){
+    return result++
     }
-  }
-
-  return true;
-}
-
-const string1 = "listen";
-const string2 = "silent";
-console.log(anagramChecker(string1, string2));
+  }  
+  
+  const counter = createCounter(10);
+    counter()
+    counter()
+    counter()
+  
+    
