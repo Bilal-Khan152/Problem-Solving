@@ -119,4 +119,3 @@ console.log(checkIfInstanceOf(new Date(), Date)); // true
 console.log(checkIfInstanceOf(new Date(), Object)); // true
 console.log(checkIfInstanceOf(Date, Date)); // false
 console.log(checkIfInstanceOf(5, Number)); // true
-console.log(checkIfInstanceOf(null, Object)); // false
